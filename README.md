@@ -1,9 +1,9 @@
 <div align="center">
 <a href="https://sanyampansari.vercel.app">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-<img alt="Sanyam Pansari — AI Agent Navigation and Web Systems" src="./assets/header-dark.svg" width="100%" />
+<source media="(prefers-color-scheme: dark)" srcset="./assets/header_dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="./assets/header_light.svg" />
+<img alt="Sanyam Pansari — AI Agent Navigation and Web Systems" src="./assets/header_dark.svg" width="100%" />
 </picture>
 </a>
 
